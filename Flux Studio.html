@@ -1,0 +1,1493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<title>Flux Studio</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Flux Studio">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#14151A">
+<meta name="description" content="Client, schedule, shot list, and invoice tracker for a one-person videography business.">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root {
+  --bg: #14151A;
+  --bg-elevated: #1A1B21;
+  --surface: #1E2026;
+  --surface-2: #242630;
+  --border: #2B2E37;
+  --text: #ECEDEF;
+  --text-dim: #9197A3;
+  --text-faint: #5B5F6B;
+  --orange: #E8833C;
+  --orange-dim: rgba(232, 131, 60, 0.16);
+  --teal: #3FA7A0;
+  --teal-dim: rgba(63, 167, 160, 0.16);
+  --red: #E5484D;
+  --red-dim: rgba(229, 72, 77, 0.16);
+  --gray-dot: #5B5F6B;
+  --radius: 14px;
+  --radius-sm: 9px;
+  --font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', system-ui, sans-serif;
+  --mono: ui-monospace, 'SF Mono', 'DejaVu Sans Mono', Menlo, monospace;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior-y: none;
+}
+button, input, select, textarea { font-family: var(--font); color: var(--text); }
+.mono { font-family: var(--mono); letter-spacing: -0.02em; }
+
+a { color: var(--teal); }
+
+#app {
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  max-width: 560px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ===== Topbar ===== */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(14px + var(--safe-top)) 18px 12px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.brand { display: flex; align-items: center; gap: 8px; }
+.brand-mark { color: var(--orange); font-size: 14px; line-height: 1; }
+.brand-name { font-weight: 700; font-size: 14px; letter-spacing: 0.12em; }
+.readout {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+  letter-spacing: 0.04em;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  padding: 5px 10px;
+}
+.icon-btn {
+  background: none; border: none; color: var(--text-dim);
+  display: flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; border-radius: 100px; cursor: pointer;
+}
+.icon-btn:hover { background: var(--surface); color: var(--text); }
+.icon-btn.small { width: 26px; height: 26px; color: var(--text-faint); flex-shrink: 0; }
+
+/* ===== Main scroll area ===== */
+#mainScroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 18px 16px calc(100px + var(--safe-bottom));
+  -webkit-overflow-scrolling: touch;
+}
+.view { display: none; }
+.view.active { display: block; animation: fadeIn .22s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  margin: 0 2px 10px;
+}
+.section-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  margin-top: 22px;
+}
+.section-head .eyebrow { margin-bottom: 10px; }
+.link-btn {
+  background: none; border: none; color: var(--teal);
+  font-size: 12.5px; font-weight: 600; cursor: pointer; padding: 4px;
+}
+
+/* ===== Stat row ===== */
+.stat-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 18px; }
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 10px;
+  text-align: center;
+}
+.stat-num { font-size: 19px; font-weight: 600; }
+.stat-label { font-size: 10.5px; color: var(--text-dim); margin-top: 4px; letter-spacing: 0.02em; }
+
+.tip {
+  background: var(--orange-dim);
+  border: 1px solid rgba(232,131,60,0.35);
+  border-radius: var(--radius-sm);
+  padding: 12px 12px 12px 14px;
+  font-size: 12.5px;
+  color: var(--text);
+  display: flex; align-items: flex-start; gap: 10px;
+  margin-bottom: 18px;
+  line-height: 1.45;
+}
+.tip-close { background: none; border: none; color: var(--text-dim); flex-shrink: 0; cursor: pointer; padding: 2px; }
+
+/* ===== Cards / rows ===== */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 13px 14px;
+  margin-bottom: 8px;
+}
+.row { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.row:active { background: var(--surface-2); }
+.row-main { flex: 1; min-width: 0; }
+.row-title { font-size: 14.5px; font-weight: 600; }
+.row-sub { font-size: 12px; color: var(--text-dim); margin-top: 2px; }
+.row-side { text-align: right; flex-shrink: 0; font-size: 12.5px; color: var(--text-dim); }
+.row > svg { color: var(--text-faint); flex-shrink: 0; }
+
+.mini-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 4px; border-bottom: 1px solid var(--border);
+  font-size: 13px; cursor: pointer; color: var(--text);
+}
+.mini-row:last-child { border-bottom: none; }
+.mini-row > svg { color: var(--text-faint); }
+
+.empty {
+  color: var(--text-faint);
+  font-size: 12.5px;
+  padding: 16px 4px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-sm);
+}
+
+/* ===== Badges / dots ===== */
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 11.5px; font-weight: 600; color: var(--text-dim);
+  background: var(--surface-2); border-radius: 100px; padding: 5px 10px;
+  flex-shrink: 0; white-space: nowrap;
+}
+.badge.small { font-size: 10.5px; padding: 3px 8px; margin-top: 4px; }
+.dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+.dot.red { background: var(--red); box-shadow: 0 0 6px rgba(229,72,77,0.7); }
+.dot.orange { background: var(--orange); box-shadow: 0 0 6px rgba(232,131,60,0.6); }
+.dot.teal { background: var(--teal); box-shadow: 0 0 6px rgba(63,167,160,0.6); }
+.dot.gray { background: var(--gray-dot); }
+
+/* ===== Bottom tab bar ===== */
+.tabbar {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  display: flex;
+  background: var(--bg-elevated);
+  border-top: 1px solid var(--border);
+  padding: 8px 6px calc(8px + var(--safe-bottom));
+  max-width: 560px;
+  margin: 0 auto;
+}
+.tab {
+  flex: 1; background: none; border: none; color: var(--text-faint);
+  display: flex; flex-direction: column; align-items: center; gap: 3px;
+  font-size: 10.5px; font-weight: 600; padding: 6px 2px; cursor: pointer;
+  letter-spacing: 0.01em;
+}
+.tab.active { color: var(--orange); }
+.tab svg { stroke-width: 1.7; }
+
+/* ===== FAB ===== */
+.fab {
+  position: absolute;
+  right: 18px;
+  bottom: calc(78px + var(--safe-bottom));
+  background: var(--orange);
+  color: #14151A;
+  border: none;
+  border-radius: 100px;
+  display: flex; align-items: center; gap: 6px;
+  padding: 13px 18px 13px 14px;
+  font-size: 13px; font-weight: 700;
+  box-shadow: 0 6px 18px rgba(232,131,60,0.35);
+  cursor: pointer;
+  z-index: 5;
+}
+.fab:active { transform: scale(0.97); }
+
+/* ===== Modal ===== */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(8,9,11,0.6);
+  display: flex; align-items: flex-end; justify-content: center;
+  opacity: 0; pointer-events: none;
+  transition: opacity .18s ease;
+  z-index: 50;
+}
+.modal-overlay.show { opacity: 1; pointer-events: auto; }
+.modal {
+  background: var(--bg-elevated);
+  border-radius: 20px 20px 0 0;
+  width: 100%; max-width: 560px;
+  max-height: 88vh;
+  display: flex; flex-direction: column;
+  transform: translateY(12px);
+  transition: transform .18s ease;
+  border: 1px solid var(--border);
+  border-bottom: none;
+}
+.modal-overlay.show .modal { transform: translateY(0); }
+.modal-head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 18px 14px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.modal-title { font-size: 15.5px; font-weight: 700; }
+.modal-body {
+  padding: 16px 18px calc(24px + var(--safe-bottom));
+  overflow-y: auto;
+  display: flex; flex-direction: column; gap: 13px;
+}
+
+/* ===== Forms ===== */
+label { font-size: 12px; color: var(--text-dim); display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+input, select, textarea {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 11px 12px;
+  font-size: 14.5px;
+  color: var(--text);
+  width: 100%;
+}
+input:focus, select:focus, textarea:focus, button:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 1px;
+}
+textarea { min-height: 64px; resize: vertical; font-family: var(--font); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.related { border-top: 1px solid var(--border); padding-top: 12px; margin-top: 2px; }
+
+.modal-actions {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; margin-top: 6px;
+}
+.modal-actions.wrap { flex-wrap: wrap; }
+.modal-actions.wrap .btn { flex: 1 1 auto; }
+
+.btn {
+  border: none; border-radius: var(--radius-sm);
+  padding: 11px 16px; font-size: 13.5px; font-weight: 700;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  cursor: pointer;
+}
+.btn.primary { background: var(--orange); color: #14151A; }
+.btn.secondary { background: var(--surface-2); color: var(--teal); border: 1px solid rgba(63,167,160,0.35); }
+.btn.danger { background: var(--red-dim); color: var(--red); }
+.btn.full { width: 100%; }
+.btn:active { transform: scale(0.98); }
+.file-btn { position: relative; cursor: pointer; }
+
+.shot-section { margin-bottom: 16px; }
+.shot-section-title { font-size: 12px; font-weight: 700; color: var(--orange); letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 6px; }
+.shot-item { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); }
+.checkline { display: flex; align-items: center; gap: 10px; flex: 1; font-size: 13.5px; font-weight: 500; cursor: pointer; }
+.checkline input { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--teal); }
+.checkline span.done { color: var(--text-faint); text-decoration: line-through; }
+.add-item-row { display: flex; gap: 8px; margin-top: 8px; }
+.add-item-row input { flex: 1; }
+.add-item-row .icon-btn { background: var(--surface-2); color: var(--teal); }
+
+.line-item { display: grid; grid-template-columns: 1fr 56px 70px 28px; gap: 6px; align-items: center; margin-bottom: 6px; }
+.line-item input { padding: 9px 8px; font-size: 13px; }
+
+.invoice-total-row { display: flex; justify-content: space-between; padding: 8px 2px; font-size: 13.5px; color: var(--text-dim); border-top: 1px solid var(--border); margin-top: 4px; }
+.invoice-total-row.strong { color: var(--text); font-weight: 700; font-size: 15px; }
+
+.inv-table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+.inv-table td { padding: 8px 4px; border-bottom: 1px solid var(--border); }
+.inv-table td:first-child { color: var(--text); }
+.inv-table td:not(:first-child) { text-align: right; color: var(--text-dim); }
+
+/* ===== Print ===== */
+#printArea { display: none; }
+@media print {
+  #app, .modal-overlay { display: none !important; }
+  #printArea { display: block !important; }
+  body { background: #fff; color: #111; }
+  .print-page { padding: 24px; max-width: 680px; margin: 0 auto; font-family: var(--font); }
+  .print-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #111; padding-bottom: 14px; margin-bottom: 18px; }
+  .print-brand { font-weight: 800; letter-spacing: 0.1em; font-size: 16px; }
+  .print-inv-num { font-family: var(--mono); color: #555; }
+  .print-meta { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 18px; font-size: 13px; }
+  .print-meta span { display: block; color: #888; font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+  .print-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+  .print-table th { text-align: left; font-size: 11px; text-transform: uppercase; color: #888; border-bottom: 1px solid #ccc; padding: 6px 4px; }
+  .print-table td { padding: 8px 4px; border-bottom: 1px solid #eee; font-size: 13px; }
+  .print-table th:not(:first-child), .print-table td:not(:first-child) { text-align: right; }
+  .print-totals { margin-left: auto; width: 220px; }
+  .print-totals > div { display: flex; justify-content: space-between; padding: 4px 0; font-size: 13px; color: #555; }
+  .print-totals .grand { border-top: 1px solid #111; margin-top: 4px; padding-top: 8px; font-size: 15px; color: #111; font-weight: 700; }
+  .print-notes { margin-top: 22px; font-size: 12px; color: #555; border-top: 1px solid #eee; padding-top: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">●</span>
+      <span class="brand-name">FLUX STUDIO</span>
+    </div>
+    <div class="readout mono" id="clockReadout">—</div>
+    <button class="icon-btn" id="settingsBtn" aria-label="Settings"></button>
+  </header>
+
+  <main id="mainScroll">
+    <section id="view-dashboard" class="view active"></section>
+    <section id="view-clients" class="view"></section>
+    <section id="view-shoots" class="view"></section>
+    <section id="view-shots" class="view"></section>
+    <section id="view-invoices" class="view"></section>
+  </main>
+
+  <button class="fab" id="fab"></button>
+
+  <nav class="tabbar">
+    <button class="tab active" data-view="dashboard"></button>
+    <button class="tab" data-view="clients"></button>
+    <button class="tab" data-view="shoots"></button>
+    <button class="tab" data-view="shots"></button>
+    <button class="tab" data-view="invoices"></button>
+  </nav>
+</div>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<div id="printArea"></div>
+
+<script>
+/* ===== Flux Studio — data layer ===== */
+const STORAGE_KEY = 'fluxstudio_data_v1';
+
+const BUILTIN_TEMPLATES = [
+  {
+    title: 'Wedding',
+    sections: [
+      { title: 'Getting Ready', items: [
+        'Bride detail shots (dress, rings, shoes)',
+        'Bride getting ready candids',
+        'Groom getting ready',
+        'Groom detail shots (suit, watch, vows)'
+      ]},
+      { title: 'Ceremony', items: [
+        'Venue establishing shot',
+        'Guests arriving',
+        'Processional',
+        'Vow exchange',
+        'Ring exchange',
+        'First kiss',
+        'Recessional'
+      ]},
+      { title: 'Portraits', items: [
+        'Couple portraits',
+        'Wedding party group',
+        'Immediate family formals',
+        'Extended family formals'
+      ]},
+      { title: 'Reception', items: [
+        'Venue / decor details',
+        'Grand entrance',
+        'First dance',
+        'Speeches / toasts',
+        'Cake cutting',
+        'Bouquet / garter toss',
+        'Open dancing',
+        'Send-off'
+      ]}
+    ]
+  },
+  {
+    title: 'Corporate / Brand',
+    sections: [
+      { title: 'Pre-Production', items: [
+        'Exterior / signage b-roll',
+        'Office / workspace establishing shots',
+        'Team candids at work'
+      ]},
+      { title: 'Interviews', items: [
+        'Lead subject interview setup',
+        'Secondary interviews',
+        'Cutaway reaction shots'
+      ]},
+      { title: 'Product / Process', items: [
+        'Product close-ups',
+        'Process / workflow b-roll',
+        'Hands-on detail shots'
+      ]},
+      { title: 'Wrap', items: [
+        'Team group shot',
+        'Drone / exterior establishing',
+        'Logo / signage close-up'
+      ]}
+    ]
+  },
+  {
+    title: 'Event / Live',
+    sections: [
+      { title: 'Arrival', items: [
+        'Venue establishing shot',
+        'Signage / step-and-repeat',
+        'Guest arrivals'
+      ]},
+      { title: 'Program', items: [
+        'Opening remarks',
+        'Key speaker(s)',
+        'Audience reaction shots',
+        'Stage wide shots'
+      ]},
+      { title: 'Atmosphere', items: [
+        'Crowd candids',
+        'Decor / detail shots',
+        'Food & beverage details'
+      ]},
+      { title: 'Wrap', items: [
+        'Closing remarks',
+        'Group / team photo',
+        'Teardown b-roll (optional)'
+      ]}
+    ]
+  }
+];
+
+function uid(prefix) {
+  return (prefix || 'id') + '_' + Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
+}
+
+function seedTemplates() {
+  return BUILTIN_TEMPLATES.map(t => ({
+    id: uid('tpl'),
+    title: t.title,
+    isTemplate: true,
+    builtIn: true,
+    shootId: null,
+    sections: t.sections.map(s => ({
+      id: uid('sec'),
+      title: s.title,
+      items: s.items.map(text => ({ id: uid('item'), text, done: false }))
+    }))
+  }));
+}
+
+function defaultData() {
+  return {
+    clients: [],
+    shoots: [],
+    shotLists: seedTemplates(),
+    invoices: [],
+    invoiceCounter: 0,
+    meta: { tipDismissed: false }
+  };
+}
+
+let data = loadData();
+
+function loadData() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (!raw) return defaultData();
+    const parsed = JSON.parse(raw);
+    if (!parsed.shotLists || !parsed.shotLists.some(s => s.builtIn)) {
+      parsed.shotLists = [...(parsed.shotLists || []), ...seedTemplates()];
+    }
+    if (!parsed.meta) parsed.meta = { tipDismissed: false };
+    return parsed;
+  } catch (e) {
+    console.error('Load failed, starting fresh', e);
+    return defaultData();
+  }
+}
+
+function saveData() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+  } catch (e) {
+    console.error('Save failed', e);
+    alert('Could not save — your device storage may be full.');
+  }
+}
+
+/* ===== Formatting helpers ===== */
+function fmtMoney(n) {
+  n = Number(n) || 0;
+  return '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function fmtDate(iso) {
+  if (!iso) return '—';
+  const d = new Date(iso + 'T00:00:00');
+  if (isNaN(d)) return iso;
+  return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+}
+
+function fmtDateFull(iso) {
+  if (!iso) return '—';
+  const d = new Date(iso + 'T00:00:00');
+  if (isNaN(d)) return iso;
+  return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+}
+
+function todayISO() {
+  const d = new Date();
+  return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+}
+
+function daysFromToday(iso) {
+  if (!iso) return null;
+  const d = new Date(iso + 'T00:00:00');
+  const t = new Date(todayISO() + 'T00:00:00');
+  return Math.round((d - t) / 86400000);
+}
+
+function esc(str) {
+  return String(str == null ? '' : str)
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+/* ===== Lookups ===== */
+function getClient(id) { return data.clients.find(c => c.id === id); }
+function clientName(id) { const c = getClient(id); return c ? c.name : 'No client'; }
+function getShoot(id) { return data.shoots.find(s => s.id === id); }
+function getShotList(id) { return data.shotLists.find(s => s.id === id); }
+function getInvoice(id) { return data.invoices.find(i => i.id === id); }
+
+function invoiceTotals(inv) {
+  const subtotal = inv.items.reduce((sum, it) => sum + (Number(it.qty) || 0) * (Number(it.rate) || 0), 0);
+  const paid = Number(inv.amountPaid) || 0;
+  const balance = Math.max(0, subtotal - paid);
+  return { subtotal, paid, balance };
+}
+
+function invoiceStatusInfo(inv) {
+  const { balance } = invoiceTotals(inv);
+  if (balance <= 0) return { label: 'Paid', dot: 'teal' };
+  const overdue = inv.dueDate && daysFromToday(inv.dueDate) < 0;
+  if (overdue) return { label: 'Overdue', dot: 'red' };
+  if (Number(inv.amountPaid) > 0) return { label: 'Partial', dot: 'orange' };
+  return { label: 'Unpaid', dot: 'red' };
+}
+
+function shootStatusInfo(shoot) {
+  const dleft = daysFromToday(shoot.date);
+  if (shoot.status === 'Delivered') return { label: 'Delivered', dot: 'teal' };
+  if (shoot.status === 'Editing') return { label: 'Editing', dot: 'orange' };
+  if (shoot.status === 'Shot') return { label: 'Shot', dot: 'orange' };
+  if (dleft !== null && dleft < 0) return { label: 'Scheduled · overdue', dot: 'red' };
+  if (dleft !== null && dleft <= 3) return { label: 'Scheduled · soon', dot: 'orange' };
+  return { label: 'Scheduled', dot: 'gray' };
+}
+
+/* ===== Icons ===== */
+function icon(name, size) {
+  size = size || 22;
+  const paths = {
+    dashboard: '<rect x="3" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.6"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.6"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.6"/>',
+    clients: '<circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-4.2 3.1-6.8 7-6.8s7 2.6 7 6.8"/>',
+    shoots: '<rect x="3" y="5" width="18" height="16" rx="2.2"/><path d="M3 9.5h18"/><path d="M8 3v4"/><path d="M16 3v4"/>',
+    shots: '<rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M9 3.5V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v.5"/><path d="M8.5 12.5l2 2 4-4.5"/>',
+    invoices: '<path d="M6 2.5h12v18l-2-1.3-2 1.3-2-1.3-2 1.3-2-1.3-2 1.3v-18z"/><path d="M9 7.5h6M9 11h6M9 14.5h4"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    back: '<path d="M15 18l-6-6 6-6"/>',
+    close: '<path d="M6 6l12 12M18 6L6 18"/>',
+    trash: '<path d="M4 7h16"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M6 7l1 13a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1l1-13"/>',
+    edit: '<path d="M4 20l1-4.2L15.5 5.3a1.5 1.5 0 0 1 2.1 0l1.1 1.1a1.5 1.5 0 0 1 0 2.1L8.2 19l-4.2 1z"/>',
+    check: '<path d="M5 13l4 4L19 7"/>',
+    print: '<rect x="6" y="3" width="12" height="7" rx="1"/><path d="M6 17H4a1 1 0 0 1-1-1v-5a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/>',
+    download: '<path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/>',
+    upload: '<path d="M12 21V9"/><path d="M7 13l5-5 5 5"/><path d="M4 4h16"/>',
+    chevron: '<path d="M9 6l6 6-6 6"/>',
+    gear: '<circle cx="12" cy="12" r="3.2"/><path d="M19.4 13.5a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6v.2a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1h-.2a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1.1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.6V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.6 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.6 1h.2a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.6 1z"/>',
+    camera: '<rect x="2.5" y="6.5" width="14" height="11" rx="2"/><path d="M16.5 10l5-2.5v9l-5-2.5"/><circle cx="9.5" cy="12" r="3"/>'
+  };
+  return `<svg viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${paths[name] || ''}</svg>`;
+}
+
+/* ===== Navigation ===== */
+let currentView = 'dashboard';
+
+function switchView(view) {
+  currentView = view;
+  document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === 'view-' + view));
+  document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === view));
+  renderCurrent();
+  updateFab();
+  document.getElementById('mainScroll').scrollTop = 0;
+}
+
+function renderCurrent() {
+  if (currentView === 'dashboard') renderDashboard();
+  if (currentView === 'clients') renderClients();
+  if (currentView === 'shoots') renderShoots();
+  if (currentView === 'shots') renderShots();
+  if (currentView === 'invoices') renderInvoices();
+}
+
+function renderAll() { renderCurrent(); }
+
+/* ===== Modal system ===== */
+function openModal(html) {
+  document.getElementById('modalBox').innerHTML = html;
+  document.getElementById('modalOverlay').classList.add('show');
+}
+function closeModal() {
+  document.getElementById('modalOverlay').classList.remove('show');
+  document.getElementById('modalBox').innerHTML = '';
+}
+
+/* ===== FAB ===== */
+function updateFab() {
+  const fab = document.getElementById('fab');
+  const labels = { dashboard: null, clients: 'Add Client', shoots: 'Add Shoot', shots: 'New List', invoices: 'New Invoice' };
+  const label = labels[currentView];
+  fab.style.display = label ? 'flex' : 'none';
+}
+function fabAction() {
+  if (currentView === 'clients') openClientForm();
+  if (currentView === 'shoots') openShootForm();
+  if (currentView === 'shots') openTemplateForm();
+  if (currentView === 'invoices') openInvoiceForm();
+}
+
+/* ===== DASHBOARD ===== */
+function renderDashboard() {
+  const outstanding = data.invoices.reduce((sum, inv) => sum + invoiceTotals(inv).balance, 0);
+  const upcoming = data.shoots
+    .filter(s => s.status !== 'Delivered' && daysFromToday(s.date) !== null && daysFromToday(s.date) >= -1)
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .slice(0, 5);
+  const attention = data.invoices
+    .filter(inv => invoiceTotals(inv).balance > 0)
+    .sort((a, b) => (a.dueDate || '').localeCompare(b.dueDate || ''))
+    .slice(0, 5);
+
+  const isStandalone = window.navigator.standalone === true;
+  const showTip = !isStandalone && !data.meta.tipDismissed;
+
+  document.getElementById('view-dashboard').innerHTML = `
+    <div class="eyebrow">Overview</div>
+    <div class="stat-row">
+      <div class="stat-card">
+        <div class="stat-num mono">${fmtMoney(outstanding)}</div>
+        <div class="stat-label">Outstanding</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num mono">${upcoming.length}</div>
+        <div class="stat-label">Upcoming Shoots</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num mono">${data.clients.length}</div>
+        <div class="stat-label">Clients</div>
+      </div>
+    </div>
+
+    ${showTip ? `
+    <div class="tip">
+      <div>Add Flux Studio to your Home Screen: tap <strong>Share</strong> → <strong>Add to Home Screen</strong> for the full-screen app feel.</div>
+      <button class="tip-close" onclick="dismissTip()">${icon('close', 16)}</button>
+    </div>` : ''}
+
+    <div class="section-head">
+      <div class="eyebrow">Upcoming Shoots</div>
+      <button class="link-btn" onclick="switchView('shoots')">View all</button>
+    </div>
+    ${upcoming.length ? upcoming.map(rowShoot).join('') : emptyState('No shoots scheduled yet.')}
+
+    <div class="section-head">
+      <div class="eyebrow">Needs Attention</div>
+      <button class="link-btn" onclick="switchView('invoices')">View all</button>
+    </div>
+    ${attention.length ? attention.map(rowInvoice).join('') : emptyState('No outstanding invoices.')}
+  `;
+}
+
+function dismissTip() {
+  data.meta.tipDismissed = true;
+  saveData();
+  renderDashboard();
+}
+
+function emptyState(text) {
+  return `<div class="empty">${esc(text)}</div>`;
+}
+
+/* ===== CLIENTS ===== */
+function renderClients() {
+  const list = [...data.clients].sort((a, b) => a.name.localeCompare(b.name));
+  document.getElementById('view-clients').innerHTML = `
+    <div class="eyebrow">Clients · ${list.length}</div>
+    ${list.length ? list.map(rowClient).join('') : emptyState('No clients yet. Tap + to add one.')}
+  `;
+}
+
+function rowClient(c) {
+  const shootCount = data.shoots.filter(s => s.clientId === c.id).length;
+  return `
+    <div class="card row" onclick="openClientForm('${c.id}')">
+      <div class="row-main">
+        <div class="row-title">${esc(c.name)}</div>
+        <div class="row-sub">${esc(c.phone || c.email || 'No contact info')}</div>
+      </div>
+      <div class="row-side mono">${shootCount} job${shootCount === 1 ? '' : 's'}</div>
+      ${icon('chevron', 18)}
+    </div>`;
+}
+
+function openClientForm(id) {
+  const c = id ? getClient(id) : null;
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">${c ? 'Edit Client' : 'Add Client'}</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <form class="modal-body" onsubmit="submitClientForm(event, '${id || ''}')">
+      <label>Name<input name="name" required value="${esc(c ? c.name : '')}" placeholder="e.g. Jordan Smith"></label>
+      <label>Phone<input name="phone" value="${esc(c ? c.phone : '')}" placeholder="(555) 555-1234" type="tel"></label>
+      <label>Email<input name="email" value="${esc(c ? c.email : '')}" placeholder="name@email.com" type="email"></label>
+      <label>Notes<textarea name="notes" placeholder="Preferences, package, referral source...">${esc(c ? c.notes : '')}</textarea></label>
+      ${c ? `
+      <div class="related">
+        <div class="eyebrow">Jobs for this client</div>
+        ${data.shoots.filter(s => s.clientId === c.id).map(s => `<div class="mini-row" onclick="closeModal();openShootForm('${s.id}')"><span>${esc(s.title)}</span><span class="mono">${fmtDate(s.date)}</span></div>`).join('') || '<div class="empty">No jobs yet.</div>'}
+      </div>` : ''}
+      <div class="modal-actions">
+        ${c ? `<button type="button" class="btn danger" onclick="deleteClient('${c.id}')">${icon('trash', 16)} Delete</button>` : '<span></span>'}
+        <button type="submit" class="btn primary">${c ? 'Save Changes' : 'Add Client'}</button>
+      </div>
+    </form>
+  `);
+}
+
+function submitClientForm(e, id) {
+  e.preventDefault();
+  const f = e.target;
+  const payload = {
+    name: f.name.value.trim(),
+    phone: f.phone.value.trim(),
+    email: f.email.value.trim(),
+    notes: f.notes.value.trim()
+  };
+  if (id) {
+    Object.assign(getClient(id), payload);
+  } else {
+    data.clients.push({ id: uid('client'), createdAt: todayISO(), ...payload });
+  }
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+function deleteClient(id) {
+  if (!confirm('Delete this client? Their jobs and invoices will remain but show as unlinked.')) return;
+  data.clients = data.clients.filter(c => c.id !== id);
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+function clientOptions(selectedId) {
+  return `<option value="">— No client —</option>` + data.clients
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map(c => `<option value="${c.id}" ${c.id === selectedId ? 'selected' : ''}>${esc(c.name)}</option>`).join('');
+}
+
+/* ===== SHOOTS ===== */
+function renderShoots() {
+  const list = [...data.shoots].sort((a, b) => a.date.localeCompare(b.date));
+  const upcoming = list.filter(s => daysFromToday(s.date) >= 0);
+  const past = list.filter(s => daysFromToday(s.date) < 0).reverse();
+  document.getElementById('view-shoots').innerHTML = `
+    <div class="eyebrow">Upcoming</div>
+    ${upcoming.length ? upcoming.map(rowShoot).join('') : emptyState('No upcoming shoots. Tap + to schedule one.')}
+    <div class="eyebrow" style="margin-top:22px">Past</div>
+    ${past.length ? past.map(rowShoot).join('') : emptyState('No past shoots yet.')}
+  `;
+}
+
+function rowShoot(s) {
+  const st = shoootStatusSafe(s);
+  return `
+    <div class="card row" onclick="openShootForm('${s.id}')">
+      <div class="row-main">
+        <div class="row-title">${esc(s.title)}</div>
+        <div class="row-sub">${esc(clientName(s.clientId))} · ${fmtDate(s.date)}${s.time ? ' · ' + esc(s.time) : ''}</div>
+      </div>
+      <div class="badge"><span class="dot ${st.dot}"></span>${st.label}</div>
+      ${icon('chevron', 18)}
+    </div>`;
+}
+function shoootStatusSafe(s) { return shootStatusInfo(s); }
+
+function openShootForm(id) {
+  const s = id ? getShoot(id) : null;
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">${s ? 'Edit Shoot' : 'Schedule Shoot'}</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <form class="modal-body" onsubmit="submitShootForm(event, '${id || ''}')">
+      <label>Job title<input name="title" required value="${esc(s ? s.title : '')}" placeholder="e.g. Smith Wedding"></label>
+      <label>Client
+        <select name="clientId">${clientOptions(s ? s.clientId : '')}</select>
+      </label>
+      <div class="grid-2">
+        <label>Date<input name="date" type="date" required value="${s ? s.date : todayISO()}"></label>
+        <label>Time<input name="time" type="time" value="${s ? s.time || '' : ''}"></label>
+      </div>
+      <label>Location<input name="location" value="${esc(s ? s.location : '')}" placeholder="Venue / address"></label>
+      <label>Status
+        <select name="status">
+          ${['Scheduled', 'Shot', 'Editing', 'Delivered'].map(opt => `<option ${s && s.status === opt ? 'selected' : ''}>${opt}</option>`).join('')}
+        </select>
+      </label>
+      <label>Notes<textarea name="notes" placeholder="Shot ideas, logistics, contact on-site...">${esc(s ? s.notes : '')}</textarea></label>
+
+      ${s ? `
+      <div class="related">
+        <div class="eyebrow">Shot List</div>
+        ${s.shotListId ? `<div class="mini-row" onclick="closeModal();openShotListView('${s.shotListId}')"><span>${esc(getShotList(s.shotListId)?.title || 'Shot list')}</span><span class="mono">${shotListProgress(s.shotListId)}</span></div>`
+          : `<button type="button" class="btn secondary full" onclick="closeModal();openTemplatePicker('${s.id}')">${icon('plus', 16)} Create Shot List</button>`}
+        <div class="eyebrow" style="margin-top:14px">Billing</div>
+        ${data.invoices.filter(i => i.shootId === s.id).map(i => `<div class="mini-row" onclick="closeModal();openInvoiceDetail('${i.id}')"><span>${esc(i.number)}</span><span class="mono">${fmtMoney(invoiceTotals(i).subtotal)}</span></div>`).join('')}
+        <button type="button" class="btn secondary full" onclick="closeModal();openInvoiceForm(null,'${s.id}')">${icon('plus', 16)} Create Invoice</button>
+      </div>` : ''}
+
+      <div class="modal-actions">
+        ${s ? `<button type="button" class="btn danger" onclick="deleteShoot('${s.id}')">${icon('trash', 16)} Delete</button>` : '<span></span>'}
+        <button type="submit" class="btn primary">${s ? 'Save Changes' : 'Schedule Shoot'}</button>
+      </div>
+    </form>
+  `);
+}
+
+function submitShootForm(e, id) {
+  e.preventDefault();
+  const f = e.target;
+  const payload = {
+    title: f.title.value.trim(),
+    clientId: f.clientId.value || null,
+    date: f.date.value,
+    time: f.time.value,
+    location: f.location.value.trim(),
+    status: f.status.value,
+    notes: f.notes.value.trim()
+  };
+  if (id) {
+    Object.assign(getShoot(id), payload);
+  } else {
+    data.shoots.push({ id: uid('shoot'), shotListId: null, ...payload });
+  }
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+function deleteShoot(id) {
+  if (!confirm('Delete this shoot? Its shot list will remain but become unlinked.')) return;
+  data.shoots = data.shoots.filter(s => s.id !== id);
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+/* ===== SHOT LISTS ===== */
+function renderShots() {
+  const templates = data.shotLists.filter(s => s.isTemplate);
+  const active = data.shotLists.filter(s => !s.isTemplate);
+  document.getElementById('view-shots').innerHTML = `
+    <div class="eyebrow">Templates</div>
+    ${templates.map(rowTemplate).join('')}
+    <div class="eyebrow" style="margin-top:22px">Active Lists</div>
+    ${active.length ? active.map(rowActiveList).join('') : emptyState('Create a shot list from a shoot, or start one here.')}
+  `;
+}
+
+function rowTemplate(t) {
+  const count = t.sections.reduce((n, sec) => n + sec.items.length, 0);
+  return `
+    <div class="card row" onclick="openShotListView('${t.id}')">
+      <div class="row-main">
+        <div class="row-title">${esc(t.title)}</div>
+        <div class="row-sub">${count} shots · ${t.sections.length} sections</div>
+      </div>
+      ${icon('chevron', 18)}
+    </div>`;
+}
+
+function rowActiveList(l) {
+  const shoot = l.shootId ? getShoot(l.shootId) : null;
+  return `
+    <div class="card row" onclick="openShotListView('${l.id}')">
+      <div class="row-main">
+        <div class="row-title">${esc(l.title)}</div>
+        <div class="row-sub">${shoot ? esc(shoot.title) : 'Unlinked'}</div>
+      </div>
+      <div class="row-side mono">${shotListProgress(l.id)}</div>
+      ${icon('chevron', 18)}
+    </div>`;
+}
+
+function shotListProgress(id) {
+  const l = getShotList(id);
+  if (!l) return '';
+  const total = l.sections.reduce((n, s) => n + s.items.length, 0);
+  const done = l.sections.reduce((n, s) => n + s.items.filter(i => i.done).length, 0);
+  return `${done}/${total}`;
+}
+
+function openTemplateForm() {
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">New Shot List</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <div class="modal-body">
+      <label>Title<input id="newListTitle" placeholder="e.g. Backyard Birthday Promo"></label>
+      <div class="modal-actions">
+        <span></span>
+        <button class="btn primary" onclick="createBlankList()">${icon('plus', 16)} Create Blank List</button>
+      </div>
+    </div>
+  `);
+}
+
+function createBlankList() {
+  const title = document.getElementById('newListTitle').value.trim() || 'Untitled List';
+  const list = { id: uid('list'), title, isTemplate: false, builtIn: false, shootId: null, sections: [{ id: uid('sec'), title: 'Shots', items: [] }] };
+  data.shotLists.push(list);
+  saveData();
+  closeModal();
+  openShotListView(list.id);
+}
+
+function openTemplatePicker(shootId) {
+  const templates = data.shotLists.filter(s => s.isTemplate);
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">Start Shot List</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <div class="modal-body">
+      <div class="eyebrow">Start from a template</div>
+      ${templates.map(t => `<div class="mini-row" onclick="createShotListFromTemplate('${shootId}','${t.id}')"><span>${esc(t.title)}</span>${icon('chevron', 16)}</div>`).join('')}
+      <button class="btn secondary full" style="margin-top:14px" onclick="createShotListFromTemplate('${shootId}', null)">${icon('plus', 16)} Start Blank Instead</button>
+    </div>
+  `);
+}
+
+function createShotListFromTemplate(shootId, templateId) {
+  const shoot = getShoot(shootId);
+  const tpl = templateId ? getShotList(templateId) : null;
+  const list = {
+    id: uid('list'),
+    title: (shoot ? shoot.title : 'Shot List') + ' — Shot List',
+    isTemplate: false,
+    builtIn: false,
+    shootId: shootId,
+    sections: tpl
+      ? tpl.sections.map(sec => ({ id: uid('sec'), title: sec.title, items: sec.items.map(it => ({ id: uid('item'), text: it.text, done: false })) }))
+      : [{ id: uid('sec'), title: 'Shots', items: [] }]
+  };
+  data.shotLists.push(list);
+  if (shoot) shoot.shotListId = list.id;
+  saveData();
+  closeModal();
+  openShotListView(list.id);
+}
+
+function openShotListView(id) {
+  const l = getShotList(id);
+  if (!l) return;
+  const shoot = l.shootId ? getShoot(l.shootId) : null;
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">${esc(l.title)}</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <div class="modal-body" id="shotListBody">
+      ${shotListBodyHtml(l, shoot)}
+    </div>
+  `);
+}
+
+function shotListBodyHtml(l, shoot) {
+  return `
+    ${shoot ? `<div class="row-sub" style="margin-bottom:10px">Linked to <strong>${esc(shoot.title)}</strong> · ${fmtDate(shoot.date)}</div>` : ''}
+    ${l.sections.map(sec => `
+      <div class="shot-section">
+        <div class="shot-section-title">${esc(sec.title)}</div>
+        ${sec.items.map(it => `
+          <div class="shot-item">
+            <label class="checkline">
+              <input type="checkbox" ${it.done ? 'checked' : ''} onchange="toggleShotItem('${l.id}','${sec.id}','${it.id}')">
+              <span class="${it.done ? 'done' : ''}">${esc(it.text)}</span>
+            </label>
+            <button class="icon-btn small" onclick="removeShotItem('${l.id}','${sec.id}','${it.id}')">${icon('close', 14)}</button>
+          </div>`).join('')}
+        <form class="add-item-row" onsubmit="addShotItem(event,'${l.id}','${sec.id}')">
+          <input name="text" placeholder="Add a shot..." required>
+          <button type="submit" class="icon-btn">${icon('plus', 18)}</button>
+        </form>
+      </div>
+    `).join('')}
+    <form class="add-item-row" onsubmit="addShotSection(event,'${l.id}')">
+      <input name="title" placeholder="Add a section (e.g. Drone Shots)...">
+      <button type="submit" class="icon-btn">${icon('plus', 18)}</button>
+    </form>
+    <div class="modal-actions">
+      <button type="button" class="btn danger" onclick="deleteShotList('${l.id}')">${icon('trash', 16)} Delete</button>
+      ${!l.isTemplate ? `<button type="button" class="btn secondary" onclick="saveListAsTemplate('${l.id}')">Save as Template</button>` : '<span></span>'}
+    </div>
+  `;
+}
+
+function refreshShotListModal(id) {
+  const l = getShotList(id);
+  const shoot = l && l.shootId ? getShoot(l.shootId) : null;
+  const body = document.getElementById('shotListBody');
+  if (body && l) body.innerHTML = shotListBodyHtml(l, shoot);
+}
+
+function toggleShotItem(listId, secId, itemId) {
+  const l = getShotList(listId);
+  const sec = l.sections.find(s => s.id === secId);
+  const it = sec.items.find(i => i.id === itemId);
+  it.done = !it.done;
+  saveData();
+  refreshShotListModal(listId);
+  if (currentView === 'shots') renderShots();
+}
+
+function removeShotItem(listId, secId, itemId) {
+  const l = getShotList(listId);
+  const sec = l.sections.find(s => s.id === secId);
+  sec.items = sec.items.filter(i => i.id !== itemId);
+  saveData();
+  refreshShotListModal(listId);
+}
+
+function addShotItem(e, listId, secId) {
+  e.preventDefault();
+  const text = e.target.text.value.trim();
+  if (!text) return;
+  const l = getShotList(listId);
+  const sec = l.sections.find(s => s.id === secId);
+  sec.items.push({ id: uid('item'), text, done: false });
+  saveData();
+  refreshShotListModal(listId);
+}
+
+function addShotSection(e, listId) {
+  e.preventDefault();
+  const title = e.target.title.value.trim();
+  if (!title) return;
+  const l = getShotList(listId);
+  l.sections.push({ id: uid('sec'), title, items: [] });
+  saveData();
+  refreshShotListModal(listId);
+}
+
+function deleteShotList(id) {
+  if (!confirm('Delete this list?')) return;
+  const l = getShotList(id);
+  if (l && l.shootId) {
+    const shoot = getShoot(l.shootId);
+    if (shoot && shoot.shotListId === id) shoot.shotListId = null;
+  }
+  data.shotLists = data.shotLists.filter(s => s.id !== id);
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+function saveListAsTemplate(id) {
+  const l = getShotList(id);
+  const title = prompt('Template name:', l.title.replace(' — Shot List', ''));
+  if (!title) return;
+  const tpl = {
+    id: uid('tpl'),
+    title,
+    isTemplate: true,
+    builtIn: false,
+    shootId: null,
+    sections: l.sections.map(sec => ({ id: uid('sec'), title: sec.title, items: sec.items.map(it => ({ id: uid('item'), text: it.text, done: false })) }))
+  };
+  data.shotLists.push(tpl);
+  saveData();
+  alert('Saved as template: ' + title);
+}
+
+/* ===== INVOICES ===== */
+function renderInvoices() {
+  const list = [...data.invoices].sort((a, b) => (b.issueDate || '').localeCompare(a.issueDate || ''));
+  document.getElementById('view-invoices').innerHTML = `
+    <div class="eyebrow">Invoices · ${list.length}</div>
+    ${list.length ? list.map(rowInvoice).join('') : emptyState('No invoices yet. Tap + to create one.')}
+  `;
+}
+
+function rowInvoice(inv) {
+  const t = invoiceTotals(inv);
+  const st = invoiceStatusInfo(inv);
+  return `
+    <div class="card row" onclick="openInvoiceDetail('${inv.id}')">
+      <div class="row-main">
+        <div class="row-title mono">${esc(inv.number)}</div>
+        <div class="row-sub">${esc(clientName(inv.clientId))} · Due ${fmtDate(inv.dueDate)}</div>
+      </div>
+      <div class="row-side">
+        <div class="mono" style="font-weight:600">${fmtMoney(t.subtotal)}</div>
+        <div class="badge small"><span class="dot ${st.dot}"></span>${st.label}</div>
+      </div>
+    </div>`;
+}
+
+let workingItems = [];
+
+function openInvoiceForm(id, shootId) {
+  const inv = id ? getInvoice(id) : null;
+  workingItems = inv ? inv.items.map(i => ({ ...i })) : [{ desc: '', qty: 1, rate: 0 }];
+  const presetShootId = inv ? inv.shootId : (shootId || null);
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">${inv ? 'Edit Invoice ' + esc(inv.number) : 'New Invoice'}</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <form class="modal-body" id="invoiceForm" onsubmit="submitInvoiceForm(event, '${id || ''}')">
+      <label>Client
+        <select name="clientId" required>${clientOptions(inv ? inv.clientId : '')}</select>
+      </label>
+      <label>Related shoot
+        <select name="shootId">
+          <option value="">— None —</option>
+          ${data.shoots.map(s => `<option value="${s.id}" ${s.id === presetShootId ? 'selected' : ''}>${esc(s.title)} (${fmtDate(s.date)})</option>`).join('')}
+        </select>
+      </label>
+      <div class="grid-2">
+        <label>Issue date<input name="issueDate" type="date" value="${inv ? inv.issueDate : todayISO()}"></label>
+        <label>Due date<input name="dueDate" type="date" value="${inv ? inv.dueDate : ''}"></label>
+      </div>
+
+      <div class="eyebrow" style="margin-top:10px">Line Items</div>
+      <div id="lineItems">${renderLineItems()}</div>
+      <button type="button" class="btn secondary full" onclick="addLineItem()">${icon('plus', 16)} Add Line Item</button>
+
+      <div class="invoice-total-row">
+        <span>Total</span>
+        <span class="mono" id="invoiceLiveTotal">${fmtMoney(workingItemsTotal())}</span>
+      </div>
+
+      <label>Notes<textarea name="notes" placeholder="Payment terms, thank-you note...">${esc(inv ? inv.notes : '')}</textarea></label>
+
+      <div class="modal-actions">
+        ${inv ? `<button type="button" class="btn danger" onclick="deleteInvoice('${inv.id}')">${icon('trash', 16)} Delete</button>` : '<span></span>'}
+        <button type="submit" class="btn primary">${inv ? 'Save Changes' : 'Create Invoice'}</button>
+      </div>
+    </form>
+  `);
+}
+
+function renderLineItems() {
+  return workingItems.map((it, idx) => `
+    <div class="line-item">
+      <input placeholder="Description" value="${esc(it.desc)}" oninput="workingItems[${idx}].desc=this.value">
+      <input type="number" min="0" step="1" placeholder="Qty" value="${it.qty}" oninput="workingItems[${idx}].qty=this.value;updateInvoiceLiveTotal()">
+      <input type="number" min="0" step="0.01" placeholder="Rate" value="${it.rate}" oninput="workingItems[${idx}].rate=this.value;updateInvoiceLiveTotal()">
+      <button type="button" class="icon-btn small" onclick="removeLineItem(${idx})">${icon('close', 14)}</button>
+    </div>
+  `).join('');
+}
+
+function workingItemsTotal() {
+  return workingItems.reduce((sum, it) => sum + (Number(it.qty) || 0) * (Number(it.rate) || 0), 0);
+}
+
+function addLineItem() {
+  workingItems.push({ desc: '', qty: 1, rate: 0 });
+  document.getElementById('lineItems').innerHTML = renderLineItems();
+  updateInvoiceLiveTotal();
+}
+function removeLineItem(idx) {
+  workingItems.splice(idx, 1);
+  document.getElementById('lineItems').innerHTML = renderLineItems();
+  updateInvoiceLiveTotal();
+}
+function updateInvoiceLiveTotal() {
+  const el = document.getElementById('invoiceLiveTotal');
+  if (el) el.textContent = fmtMoney(workingItemsTotal());
+}
+
+function nextInvoiceNumber() {
+  data.invoiceCounter += 1;
+  return 'FS-' + String(data.invoiceCounter).padStart(4, '0');
+}
+
+function submitInvoiceForm(e, id) {
+  e.preventDefault();
+  const f = e.target;
+  const items = workingItems.filter(it => it.desc.trim() !== '' || Number(it.rate) > 0).map(it => ({ desc: it.desc.trim(), qty: Number(it.qty) || 0, rate: Number(it.rate) || 0 }));
+  const payload = {
+    clientId: f.clientId.value,
+    shootId: f.shootId.value || null,
+    issueDate: f.issueDate.value,
+    dueDate: f.dueDate.value,
+    notes: f.notes.value.trim(),
+    items
+  };
+  if (id) {
+    Object.assign(getInvoice(id), payload);
+  } else {
+    data.invoices.push({ id: uid('inv'), number: nextInvoiceNumber(), amountPaid: 0, ...payload });
+  }
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+function deleteInvoice(id) {
+  if (!confirm('Delete this invoice?')) return;
+  data.invoices = data.invoices.filter(i => i.id !== id);
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+function openInvoiceDetail(id) {
+  const inv = getInvoice(id);
+  const t = invoiceTotals(inv);
+  const st = invoiceStatusInfo(inv);
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title mono">${esc(inv.number)}</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <div class="modal-body">
+      <div class="badge"><span class="dot ${st.dot}"></span>${st.label}</div>
+      <div class="row-sub" style="margin:10px 0">${esc(clientName(inv.clientId))} · Issued ${fmtDate(inv.issueDate)} · Due ${fmtDate(inv.dueDate)}</div>
+
+      <table class="inv-table">
+        ${inv.items.map(it => `<tr><td>${esc(it.desc)}</td><td class="mono">${it.qty} × ${fmtMoney(it.rate)}</td><td class="mono">${fmtMoney(it.qty * it.rate)}</td></tr>`).join('')}
+      </table>
+      <div class="invoice-total-row"><span>Subtotal</span><span class="mono">${fmtMoney(t.subtotal)}</span></div>
+      <div class="invoice-total-row"><span>Paid</span><span class="mono">${fmtMoney(t.paid)}</span></div>
+      <div class="invoice-total-row strong"><span>Balance</span><span class="mono">${fmtMoney(t.balance)}</span></div>
+
+      ${inv.notes ? `<div class="row-sub" style="margin-top:10px">${esc(inv.notes)}</div>` : ''}
+
+      <div class="modal-actions wrap">
+        <button class="btn secondary" onclick="closeModal();openInvoiceForm('${inv.id}')">${icon('edit', 16)} Edit</button>
+        <button class="btn secondary" onclick="openPaymentModal('${inv.id}')">Record Payment</button>
+        <button class="btn secondary" onclick="printInvoice('${inv.id}')">${icon('print', 16)} Print</button>
+        <button class="btn danger" onclick="deleteInvoice('${inv.id}')">${icon('trash', 16)} Delete</button>
+      </div>
+    </div>
+  `);
+}
+
+function openPaymentModal(id) {
+  const inv = getInvoice(id);
+  const t = invoiceTotals(inv);
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">Record Payment</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <form class="modal-body" onsubmit="submitPayment(event,'${id}')">
+      <div class="row-sub">Current balance: <strong class="mono">${fmtMoney(t.balance)}</strong></div>
+      <label>Amount received<input name="amount" type="number" step="0.01" min="0" required value="${t.balance.toFixed(2)}"></label>
+      <div class="modal-actions">
+        <span></span>
+        <button class="btn primary" type="submit">Save Payment</button>
+      </div>
+    </form>
+  `);
+}
+
+function submitPayment(e, id) {
+  e.preventDefault();
+  const inv = getInvoice(id);
+  const amount = Number(e.target.amount.value) || 0;
+  inv.amountPaid = (Number(inv.amountPaid) || 0) + amount;
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+function printInvoice(id) {
+  const inv = getInvoice(id);
+  const c = getClient(inv.clientId);
+  const t = invoiceTotals(inv);
+  document.getElementById('printArea').innerHTML = `
+    <div class="print-page">
+      <div class="print-head">
+        <div class="print-brand">FLUX STUDIO</div>
+        <div class="print-inv-num">${esc(inv.number)}</div>
+      </div>
+      <div class="print-meta">
+        <div><span>Billed to</span><strong>${esc(c ? c.name : 'Client')}</strong>${c && c.email ? `<div>${esc(c.email)}</div>` : ''}${c && c.phone ? `<div>${esc(c.phone)}</div>` : ''}</div>
+        <div><span>Issue date</span><strong>${fmtDateFull(inv.issueDate)}</strong></div>
+        <div><span>Due date</span><strong>${fmtDateFull(inv.dueDate)}</strong></div>
+      </div>
+      <table class="print-table">
+        <thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead>
+        <tbody>
+          ${inv.items.map(it => `<tr><td>${esc(it.desc)}</td><td>${it.qty}</td><td>${fmtMoney(it.rate)}</td><td>${fmtMoney(it.qty * it.rate)}</td></tr>`).join('')}
+        </tbody>
+      </table>
+      <div class="print-totals">
+        <div><span>Subtotal</span><strong>${fmtMoney(t.subtotal)}</strong></div>
+        <div><span>Paid</span><strong>${fmtMoney(t.paid)}</strong></div>
+        <div class="grand"><span>Balance Due</span><strong>${fmtMoney(t.balance)}</strong></div>
+      </div>
+      ${inv.notes ? `<div class="print-notes">${esc(inv.notes)}</div>` : ''}
+    </div>
+  `;
+  window.print();
+}
+
+/* ===== SETTINGS / BACKUP ===== */
+function openSettings() {
+  openModal(`
+    <div class="modal-head">
+      <div class="modal-title">Settings & Backup</div>
+      <button class="icon-btn" onclick="closeModal()">${icon('close', 20)}</button>
+    </div>
+    <div class="modal-body">
+      <div class="row-sub">Your data lives in this browser only. Export a backup regularly, especially before clearing Safari data or switching phones.</div>
+      <button class="btn secondary full" onclick="exportData()">${icon('download', 16)} Export Backup (.json)</button>
+      <label class="btn secondary full file-btn">${icon('upload', 16)} Import Backup
+        <input type="file" accept="application/json" onchange="importData(event)" style="display:none">
+      </label>
+      <button class="btn danger full" onclick="clearAllData()">${icon('trash', 16)} Erase All Data</button>
+      <div class="row-sub" style="margin-top:18px;opacity:.6">Flux Studio — built for one-person crews.</div>
+    </div>
+  `);
+}
+
+function exportData() {
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'flux-studio-backup-' + todayISO() + '.json';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(url);
+}
+
+function importData(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(reader.result);
+      if (!parsed.clients || !parsed.shoots || !parsed.invoices) throw new Error('bad shape');
+      if (!confirm('Import this backup? It will replace all current data.')) return;
+      data = parsed;
+      saveData();
+      closeModal();
+      renderAll();
+      alert('Backup imported.');
+    } catch (err) {
+      alert('That file does not look like a valid Flux Studio backup.');
+    }
+  };
+  reader.readAsText(file);
+}
+
+function clearAllData() {
+  if (!confirm('Erase ALL clients, shoots, shot lists, and invoices? This cannot be undone.')) return;
+  if (!confirm('Really erase everything? Consider exporting a backup first.')) return;
+  data = defaultData();
+  saveData();
+  closeModal();
+  renderAll();
+}
+
+/* ===== Clock readout ===== */
+function startClock() {
+  const el = document.getElementById('clockReadout');
+  function tick() {
+    const d = new Date();
+    const date = d.toLocaleDateString('en-US', { month: 'short', day: '2-digit' }).toUpperCase();
+    const time = d.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+    el.textContent = `${date} · ${time}`;
+  }
+  tick();
+  setInterval(tick, 1000 * 15);
+}
+
+/* ===== Init ===== */
+function init() {
+  document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => switchView(t.dataset.view)));
+  document.getElementById('fab').addEventListener('click', fabAction);
+  document.getElementById('modalOverlay').addEventListener('click', (e) => { if (e.target.id === 'modalOverlay') closeModal(); });
+  document.getElementById('settingsBtn').addEventListener('click', openSettings);
+  startClock();
+  switchView('dashboard');
+}
+
+document.addEventListener('DOMContentLoaded', init);
+
+</script>
+<script>
+// Populate icon-only buttons / nav now that icon() exists
+document.getElementById('settingsBtn').innerHTML = icon('gear', 19);
+document.getElementById('fab').innerHTML = icon('plus', 18) + '<span class="fab-label"></span>';
+const TAB_DEFS = [
+  ['dashboard', 'dashboard', 'Home'],
+  ['clients', 'clients', 'Clients'],
+  ['shoots', 'shoots', 'Shoots'],
+  ['shots', 'shots', 'Shots'],
+  ['invoices', 'invoices', 'Invoices']
+];
+document.querySelectorAll('.tab').forEach((t, i) => {
+  const [, iconName, label] = TAB_DEFS[i];
+  t.innerHTML = icon(iconName, 21) + '<span>' + label + '</span>';
+});
+const FAB_LABELS = { clients: 'Add Client', shoots: 'Add Shoot', shots: 'New List', invoices: 'New Invoice' };
+const _origUpdateFab = updateFab;
+updateFab = function() {
+  const fab = document.getElementById('fab');
+  const label = FAB_LABELS[currentView];
+  fab.style.display = label ? 'flex' : 'none';
+  if (label) fab.querySelector('.fab-label').textContent = label;
+};
+</script>
+</body>
+</html>
